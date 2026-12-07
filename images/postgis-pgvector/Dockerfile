@@ -1,4 +1,4 @@
-# Pinned to the digest the infra-postgres clusters run, not the moving 15-3.5 tag: a rebuilt base can bring
+# Pinned to the digest our clusters run, not the moving 15-3.5 tag: a rebuilt base can bring
 # another glibc (silently breaking text indexes of glibc-collated databases) or another PostGIS version.
 FROM ghcr.io/cloudnative-pg/postgis@sha256:1ba423156a7ddbbe354dead4e78e17797c3ce48fd3709851a64d751080b5b517
 
