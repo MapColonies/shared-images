@@ -29,6 +29,10 @@
     "images/grafana": {
       "release-type": "simple",
       "package-name": "grafana"
+    },
+    "images/postgis-pgvector": {
+      "release-type": "simple",
+      "package-name": "postgis-pgvector"
     }
   }
 }
