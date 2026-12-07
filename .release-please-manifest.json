@@ -6,5 +6,5 @@
   "images/sftpgo": "1.0.0",
   "images/sftpgo-node-exporter": "1.0.0",
   "images/grafana": "2.0.0",
-  "images/postgis-pgvector": "1.0.0"
+  "images/postgis-pgvector": "1.1.0"
 }
